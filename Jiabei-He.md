@@ -1,1 +1,1 @@
-log
+Aug 25-29:  Created this personal log
