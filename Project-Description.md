@@ -1,6 +1,6 @@
 ## **What Is The Project?**
 
-BuffaloBee is a website based on an expanded delivery demand during the COVID-19 epidemic, the duty of XXX is to let customers place grocery shopping orders at home. After the order has been placed, the customer can choose to have the delivery while they sitting on their couch, or they can do a curbside pickup without getting out from their car. 
+BuffaloBee is a website based on an expanded delivery demand during the COVID-19 epidemic, the duty of BuffaloBee is to let customers place grocery shopping orders at home. After the order has been placed, the customer can choose to have the delivery while they sitting on their couch, or they can do a curbside pickup without getting out from their car. 
 
 ## **How Will It Be Built?**
 
