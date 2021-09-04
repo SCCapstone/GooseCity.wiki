@@ -6,3 +6,4 @@
 ### Personas
 * [Zzhuo](https://github.com/SCCapstone/GooseCity/wiki/Zeliang-Zhuo)
 * [Hjiabei](https://github.com/SCCapstone/GooseCity/wiki/Jiabei-He)
+* [xingcheng](https://github.com/SCCapstone/GooseCity/wiki/Xingcheng-Ren)
