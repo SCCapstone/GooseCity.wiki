@@ -7,4 +7,4 @@
 3. As John Kerry, I want the system to allow users to create accounts and login settings. There will be security prompts for the creation of passwords and their username, and the purchase records could be tracked after each purchase.
 
 
-4. As William Inge, I want the system to allow the user to add multiple goods into the shopping cart and checkout at one time.
+4. As William Inge, I want the system to allow the user to add multiple goods into the shopping cart and checkout at one time，Also the user will be able to delete those goods they don't want from the shopping cart.
