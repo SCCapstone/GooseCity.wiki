@@ -1,3 +1,5 @@
 ## **User Stories**
 
 1. As John Kerry, I want the system to fetch products data from Amazon, such as pictures, prices and comments. and I want the database keep update.
+
+2. As John Kerry, I want the system to be easy and reliable for customer as well as our company, so that everyone in the company and customers will be able to access and use the system with no problems.
