@@ -3,3 +3,5 @@
 1. As John Kerry, I want the system to fetch products data from Amazon, such as pictures, prices and comments. and I want the database keep update.
 
 2. As John Kerry, I want the system to be easy and reliable for customer as well as our company, so that everyone in the company and customers will be able to access and use the system with no problems.
+
+3. As John Kerry, I need to create my own accounts and login settings. There will be security prompts for the creation of passwords and my username, and the purchase records could be tracked after each purchase.
