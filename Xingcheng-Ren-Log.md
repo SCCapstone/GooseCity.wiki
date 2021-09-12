@@ -7,3 +7,4 @@ Started learning python because the group decided to use it to edit web pages.
 
 I am trying to learn how to use python with pycharm and knowing how get the input and output in python.
 Write and record the need of the users and type the user story for them.
+joining the team meeting.
