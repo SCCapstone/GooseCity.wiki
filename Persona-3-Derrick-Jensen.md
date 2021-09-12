@@ -1,3 +1,5 @@
+![Derrick Jensen](https://images.unsplash.com/photo-1568990545613-aa37e9353eb6?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1300&q=80)
+
 ## Backstory
 Derrick Jensen is 32 years old male who is currently a sales executive who is working in a dealership. Jensen has graduated from Penn State University in 2010. When he was a child, his father ran a wood workshop and so he has a great passion for craftsmanship. He has shown great interest in mechanical assembly and modified cars, and of course, woodwork.
 
