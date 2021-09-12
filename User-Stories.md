@@ -9,8 +9,8 @@
 
 4. As William Inge, I want the system to allow the user to add multiple goods into the shopping cart and checkout at one time，Also the user will be able to delete those goods they don't want from the shopping cart.
 
-4. As William Inge, I want a good-looking user interface and a simple operating system.
+5. As William Inge, I want a good-looking user interface and a simple operating system.
 
 6. As William Inge, I want our products can be directly lookup in search bar and display to customers accurately.
 
-7.AS Derrick Jensen, I want I can check the customer are able to check their order status and shipping information.
+7. AS Derrick Jensen, I want I can check the customer are able to check their order status and shipping information.
