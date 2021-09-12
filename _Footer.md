@@ -1,1 +1,1 @@
-As William Inge, I want our products can be directly lookup by search and display to customers accurately and accurately.
+6. As William Inge, I want our products can be directly lookup by search and display to customers accurately and accurately.
