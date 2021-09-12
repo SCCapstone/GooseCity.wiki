@@ -14,4 +14,6 @@
 
 7. As Derrick Jensen, I want I can check the customer are able to check their order status and shipping information.
 
-8. As Derrick Jensen， I want to see the pictures of each product, production location information, ingredients, and related comments.
+8. As Derrick Jensen， I want to have a place where I can see comments from other customs. In this way, I can see the effect of other people's use of this thing or whether there are other defects to provide a reference value for my choice.
+
+9. As Derrick Jensen, I want to see the product's parameters, introductions and have pictures that can preview this product.
