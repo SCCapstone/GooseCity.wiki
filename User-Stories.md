@@ -12,4 +12,4 @@
 
 6. As William Inge, I want our products can be directly lookup in search bar and display to customers accurately.
 
-7. AS Derrick Jensen, I want I can check the customer are able to check their order status and shipping information.
+7. As Derrick Jensen, I want I can check the customer are able to check their order status and shipping information.
