@@ -8,3 +8,8 @@ Started learning python because the group decided to use it to edit web pages.
 I am trying to learn how to use python with pycharm and knowing how get the input and output in python.
 Write and record the need of the users and type the user story for them.
 joining the team meeting.
+
+## **September 19 2021**
+
+Improve the user story. I learned how to store the array in python and how to edit, add, and delete the database using the MySQL computer language. Read the python web editing book, Learn Web Development with Python: Get hands-on with Python Programming and Django web development.
+
