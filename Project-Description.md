@@ -7,9 +7,11 @@ BuffaloBee is a website based on an expanded delivery demand during the COVID-19
 This website will be coded in JavaScript and use React to building the user interfaces under the Bootstrap framework. The database will be using MongoDB, which is a free but Strong and efficient Database. And while the project has finished, all the work will be deployed through Heroku.
 
 ## **What Will You Do?**
+
 Zeliang and Jiabei will focus on the front-end development, and Xingchen will pushing on the UI as Weihang and Chenhao foucuing on the back-end development.
 
 ## **Client Information**
+
 Framework: Django
 Languages: Python
 IDE: Any
