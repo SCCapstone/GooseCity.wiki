@@ -10,12 +10,15 @@ This website will be coded in JavaScript and use React to building the user inte
 
 Zeliang and Jiabei will focus on the front-end development, and Xingchen will pushing on the UI as Weihang and Chenhao foucuing on the back-end development.
 
-## **Client Information**
-
+## **Technology**
 Framework: Django
+
 Languages: Python
+
 IDE: Any
+
 Backend Server: MongoDb
+
 APIs: Rainforest API
 
 ## **Client Information**
