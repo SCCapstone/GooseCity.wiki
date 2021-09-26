@@ -11,4 +11,4 @@ We went for a minimalist design for our web. Because over designed page will mak
 ## **The Shopping Cart View**
 
 ## **User Account**
-
+![User Account](https://github.com/SCCapstone/GooseCity/blob/main/WeChat%20Image_20210926181801.png)
