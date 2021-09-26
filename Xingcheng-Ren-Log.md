@@ -13,3 +13,5 @@ joining the team meeting.
 
 Improve the user story. I learned how to store the array in python and how to edit, add, and delete the database using the MySQL computer language. Read the python web editing book, Learn Web Development with Python: Get hands-on with Python Programming and Django web development.
 
+## **September 26 2021**
+The research analyzed the user information pages of various shopping websites, such as Amazon, Apple, and eBay. It’s important to find a simple and clear user information page, just like Apple’s official website, the classic black and white color interface, order details, shipping address.....At the same time, I participated in the group meeting, uploaded my own design page, and teammates discussion.
