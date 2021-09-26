@@ -3,7 +3,7 @@
 ## **The Main View**
 
 ## **The Login Page**
-![login](https://wireframepro.mockflow.com/view/MvzdH4zC3h)
+![login page](https://github.com/Jiabei1208/stockperdiction/blob/master/WechatIMG220%202.png)
 
 ## **The Product View**
 
