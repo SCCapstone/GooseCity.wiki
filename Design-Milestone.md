@@ -7,7 +7,7 @@ We went for a minimalist design for our web. Because over designed page will mak
 ![login page](https://github.com/Jiabei1208/stockperdiction/blob/master/WechatIMG220%202.png)
 
 ## **The Product View**
-
+![Product View](https://github.com/mike3124/production1/blob/main/PRODUCTION.png)
 ## **The Shopping Cart View**
 
 ## **User Account**
