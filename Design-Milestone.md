@@ -1,6 +1,6 @@
 ## **General Thoughts**
 
-We went for a minimalist design for our web. Because over designed page will make customers difficult to find what they are looking for. We only want visuals and images for products so that we can  keep things clean, clear, and concise. Customers can click on images to view products.
+We went for a minimalist design for our web. Because over designed page will make customers difficult to find what they are looking for. We only want visuals and images for products so that we can keep things clean, clear, and concise. Customers can click on images to view products. With minimal color contrast and extensive use of black as the theme, users can clearly find the features they want.
 
 ## **The Main View**
 ![Main View](https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)
@@ -10,6 +10,8 @@ This is the main view of the application. The top bar has and log in and sign in
 
 ![login page](https://github.com/Jiabei1208/stockperdiction/blob/master/WechatIMG220%202.png)
 ![sign up](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.07.39%20PM.png)
+
+These two pages are for login and sign up。
 
 ## **The Product View**
 ![Product View](https://github.com/mike3124/production1/blob/main/PRODUCTION.png)
