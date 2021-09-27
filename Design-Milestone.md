@@ -9,6 +9,7 @@ This is the main view of the application. The top bar has and log in and sign in
 ## **The Login Page**
 
 ![login page](https://github.com/Jiabei1208/stockperdiction/blob/master/WechatIMG220%202.png)
+![sign up](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.07.39%20PM.png)
 
 ## **The Product View**
 ![Product View](https://github.com/mike3124/production1/blob/main/PRODUCTION.png)
