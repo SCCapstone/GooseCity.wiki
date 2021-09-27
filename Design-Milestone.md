@@ -36,3 +36,10 @@ These two pages are for login and sign up。
 ![wish list](https://github.com/Jiabei1208/stockperdiction/blob/master/3881632704302_.pic.jpg)
 
 This is a user information interface. It can display the user's personal information, shipping address and previous order records. At the same time, the bottom of the interface also displays the most worrying issues for consumers. If the customer has multiple addresses, they can be displayed one by one on individual users.
+
+## **Order Histoy**
+![Order Histoy](https://github.com/IvesZ/Design-/blob/main/6d5348d337711e13991e1041d0559a7.png)
+* Order histoy page
+  * User can view order histoy
+  * User can back to account by home button
+  * Ads and user can view linked products
