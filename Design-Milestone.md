@@ -18,6 +18,6 @@ These two pages are for login and sign up。
 ## **The Shopping Cart View**
 
 ## **User Account**
-![User Account](https://github.com/csce350-fall20/program-4-1146984342/blob/master/WeChat%20Image_20210926181801.png)
+![User Account](https://github.com/1146984342/ffff)
 
 This is a user information interface. It can display the user's personal information, shipping address and previous order records. At the same time, the bottom of the interface also displays the most worrying issues for consumers. If the customer has multiple addresses, they can be displayed one by one on individual users.
