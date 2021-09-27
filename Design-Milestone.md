@@ -33,12 +33,17 @@ These two pages are for login and sign up。
 
 ## **The Shopping Cart View**
 ![Shopping Cart](https://github.com/LittlePickle/cart/blob/main/Cart.png)
-The BuffloBee Shopping cart will cotain the fllowing feature:
-*The pitcure, name, and price of the Products which user had add in sholud list in the page clearly
-*User will able to select/unselect things they want to purchase this time.
-*User can choose to add or delet goods from the shooping cart derictly
-*All of the price info will list in the bottom right coner of the webpage. The subtotal will be list in detail.
-*The "Proceed to Checkout" bottom will lead user to the checkout page
+The BuffloBee Shopping cart will contain the following feature:
+
+*The picture, name, and price of the Products that the user had add-in should list on the page clearly.
+
+*User will be able to select/unselect things they want to purchase this time.
+
+*User can choose to add or delete goods from the shopping cart directly.
+
+*All of the price info will list in the bottom right corner of the webpage. The subtotal will be list in detail.
+
+*The "Proceed to Checkout" bottom will lead the user to the checkout page.
 
 ## **User Account**
 ![User Account](https://github.com/1146984342/ffff/blob/main/new.png)
