@@ -14,6 +14,7 @@
   * User can search products by name
 * Products display 
   * Center holds a list of ADs and display in turns. 
+  * Display searched products 
   * Under the ADs is a list of tops sells and  most recently viewed products.
 
 ![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
