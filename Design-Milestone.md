@@ -1,12 +1,23 @@
 ## **General Thoughts**
 
-We went for a minimalist design for our web. Because over designed page will make customers difficult to find what they are looking for. We only want visuals and images for products so that we can keep things clean, clear, and concise. Customers can click on images to view products. With minimal color contrast and extensive use of black as the theme, users can clearly find the features they want.
+* We went for a minimalist design for our web. Because over designed page will make customers difficult to find what they are looking for. We only want visuals and images for products so that we can keep things clean, clear, and concise. Customers can click on images to view products. With minimal color contrast and extensive use of black as the theme, users can clearly find the features they want.
+
+* Color Scheme 
+
+  Black (#000000), White (#FFFFFF), Blue  (#43c1f9)
 
 ## **The Main View**
 ![Main View](https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)
-This is the main view of the application. The top bar has and log in and sign in buttons on right and a search bar at the center and the left is a web logo and a drop down bar. Center holds a list of ADs and display in turns. Under the ADs is a list of tops sells and  most recently viewed products.
+* This is the main view of the application. log in or sign in
+  * User can log in or sign in for account
+* Search products
+  * User can search products by name
+* Products display 
+  * Center holds a list of ADs and display in turns. 
+  * Under the ADs is a list of tops sells and  most recently viewed products.
+
 ![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
-The top bar changes after user log in
+* The top bar changes after user log in
 
 ## **The Login Page**
 
