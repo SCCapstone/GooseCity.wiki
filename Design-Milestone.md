@@ -28,7 +28,7 @@
 These two pages are for login and sign up。
 
 ## **The Product View**
-![Product View](https://github.com/mike3124/production1/blob/main/PRODUCTION.png)
+![Product View](https://github.com/mike3124/production1/blob/main/p2.png)
 ## **The Shopping Cart View**
 
 ## **User Account**
