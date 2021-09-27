@@ -48,34 +48,33 @@ This Product View page will have:
 ![Shopping Cart](https://github.com/LittlePickle/cart/blob/main/Cart.png)
 The BuffloBee Shopping cart will contain the following feature:
 
-*The picture, name, and price of the Products that the user had add-in should list on the page clearly.
+* The picture, name, and price of the Products that the user had add-in should list on the page clearly.
 
-*User will be able to select/unselect things they want to purchase this time.
+* User will be able to select/unselect things they want to purchase this time.
 
-*User can choose to add or delete goods from the shopping cart directly.
+* User can choose to add or delete goods from the shopping cart directly.
 
-*All of the price info will list in the bottom right corner of the webpage. The subtotal will be list in detail.
+* All of the price info will list in the bottom right corner of the webpage. The subtotal will be list in detail.
 
-*The "Proceed to Checkout" bottom will lead the user to the checkout page.
+* The "Proceed to Checkout" bottom will lead the user to the checkout page.
 
 ## **The Check-out Page View**
 ![Check-out](https://github.com/LittlePickle/cart/blob/main/Checkout.png)
 The BuffloBee Check-out page will contain the following feature:
 *On the top of the website, users can choose:
-	*Their card type or Payment Method.
-	*To use the method which already been saved to make the payment once the user has log-in with their account
-	*Enter the card information as a one-time purchase.
+	* Their card type or Payment Method.
+	* To use the method which already been saved to make the payment once the user has log-in with their account
+	* Enter the card information as a one-time purchase.
 
-*For the Shipping address, Those features will be included:
-	*User can type in their address for the single time purchase.
-	*User will be able to use their saved information once they had login.
+* For the Shipping address, Those features will be included:
+	* User can type in their address for the single time purchase.
+	* User will be able to use their saved information once they had login.
 
-*On the right of the webpage:
-	*The order info will list up in the area
-		*All the costs will be list detail in the section.
-\		*The total amount will add up and show at end of the section
-
-	*The Buttom will lead the user to finish the payment info and process the final website.
+* On the right of the webpage:
+	* The order info will list up in the area
+		* All the costs will be list detail in the section.
+		* The total amount will add up and show at end of the section
+	* The Buttom will lead the user to finish the payment info and process the final website.
 
 ## **User Account**
 ![User Account](https://github.com/1146984342/ffff/blob/main/new.png)
