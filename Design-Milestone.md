@@ -32,6 +32,7 @@ These two pages are for login and sign up。
 
 ## **User Account**
 ![User Account](https://github.com/1146984342/ffff/blob/main/tt.png)
+![Address](https://github.com/1146984342/ffff/blob/main/add.png)
 ![wish list](https://github.com/Jiabei1208/stockperdiction/blob/master/3881632704302_.pic.jpg)
 
 This is a user information interface. It can display the user's personal information, shipping address and previous order records. At the same time, the bottom of the interface also displays the most worrying issues for consumers. If the customer has multiple addresses, they can be displayed one by one on individual users.
