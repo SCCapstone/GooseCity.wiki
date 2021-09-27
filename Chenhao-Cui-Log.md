@@ -1,5 +1,7 @@
-8/25 Join the Group meeting.
+8/25/2021 Join the Group meeting.
 
-9/4 Personal Log Created.
+9/4/2021 Personal Log Created.
 
-9/11 Join the team meeting and created 3 persona and finish the 9 user stories
+9/11/2021 Join the team meeting and created 3 persona and finish the 9 user stories
+
+9/26/2021 After a couple of group meetings, the prototype of BuffaloBee has been created. I was in charge of the Shopping Cart and The check-out.
