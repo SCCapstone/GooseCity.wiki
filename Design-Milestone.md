@@ -10,7 +10,7 @@ The top bar changes after user log in
 
 ## **The Login Page**
 
-![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.43.45%20PM.png)
+![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)
 ![Sign up](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.46.18%20PM.png)
 
 These two pages are for login and sign up。
