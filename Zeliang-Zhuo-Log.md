@@ -1,3 +1,11 @@
+## **September 26 2021**
+
+Atteded grop meeting, finsihed Design Milestone.
+
+## **September 19 2021**
+
+nothing done
+
 ## **September 12 2021**
 
 Atteded grop meeting, finsihed personas and user stories.
