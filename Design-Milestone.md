@@ -31,7 +31,7 @@ These two pages are for login and sign up。
 ## **The Shopping Cart View**
 
 ## **User Account**
-![User Account](https://github.com/1146984342/ffff/blob/main/tt.png)
+![User Account](https://github.com/1146984342/ffff/blob/main/new.png)
 ![Address](https://github.com/1146984342/ffff/blob/main/add.png)
 ![wish list](https://github.com/Jiabei1208/stockperdiction/blob/master/3881632704302_.pic.jpg)
 
