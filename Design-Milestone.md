@@ -29,8 +29,13 @@ These two pages are for login and sign up。
 
 ## **The Product View**
 ![Product View](https://github.com/mike3124/production1/blob/main/p2.png)
-
-
+ In this Product View page will have:
+  *The pictures for products and different colors, sizes, and other information.
+  *Price, and discount.
+  *Customer can purchase directly or add to the shopping cart and pay it later, also can add promo code to see discount.
+  *Show, it will support shipping and return.
+  *Provide a comment area to customers for rate and write some comments for this production.
+  *Also, this will show this product is in stock right now. If not, customers can add this product to their wish list.
 ## **The Shopping Cart View**
 ![Shopping Cart](https://github.com/LittlePickle/cart/blob/main/Cart.png)
 The BuffloBee Shopping cart will contain the following feature:
