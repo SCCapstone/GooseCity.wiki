@@ -5,6 +5,8 @@ We went for a minimalist design for our web. Because over designed page will mak
 ## **The Main View**
 ![Main View](https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)
 This is the main view of the application. The top bar has and log in and sign in buttons on right and a search bar at the center and the left is a web logo and a drop down bar. Center holds a list of ADs and display in turns. Under the ADs is a list of tops sells and  most recently viewed products.
+![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
+The top bar changes after user log in
 
 ## **The Login Page**
 
