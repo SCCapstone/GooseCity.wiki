@@ -14,4 +14,4 @@ I Create the first Django project and use bootstrap to create the homepage's UI,
 Attend the third group meeting, Upload the web design.
 
 # Sep 26 - OCT 3: 
-Doing research.
+Doing research for file management.
