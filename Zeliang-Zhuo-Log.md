@@ -1,3 +1,7 @@
+## **October 3**
+
+Doing my research for eBay API
+
 ## **September 26 2021**
 
 Atteded grop meeting, finsihed Design Milestone.
