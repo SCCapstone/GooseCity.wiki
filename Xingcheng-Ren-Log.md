@@ -1,5 +1,5 @@
 # OCT3-OCT9
-Doing milestone research. upload the project that is a simple website in text and image with two sub-websites. In the file, it has a static image.
+Doing milestone research. upload the project that is a simple website in text and image with two sub-websites. In the file, it has a static image. In below link that has a video link in the readme.md, it could show how the project exactly is going on.
 https://github.com/SCCapstone/research-milestone-1146984342
 ## **August 25 2021**
 
