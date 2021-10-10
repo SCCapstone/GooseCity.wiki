@@ -1,3 +1,6 @@
+# OCT3-OCT9
+Doing milestone research. upload the project that is a simple website in text and image with two sub-websites. In the file, it has a static image.
+https://github.com/SCCapstone/research-milestone-1146984342
 ## **August 25 2021**
 
 I created this personal blog. Anded join the August 25 group meeting.
