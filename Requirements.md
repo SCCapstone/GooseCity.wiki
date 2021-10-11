@@ -39,7 +39,7 @@ This Product View page will have:
 
 * 4.3 User can select/unselect things they want to purchase.
 
-* 4.4 User can add or delete goods from the shopping cart.
+* 4.4 User can add or delete goods from the shopping cart. If the product is already in the shopping cart, add 1 to the original quantity.
 
 * 4.5 User can checkout from Shopping Cart.
 
