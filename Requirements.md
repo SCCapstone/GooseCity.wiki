@@ -5,6 +5,8 @@
 
 * 1.2 User can view products on home page.
 
+* 1.3 User can log out account.
+
 ## **2. User can log in and sgin on**
 
 ![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)
