@@ -3,3 +3,5 @@
 9/11/2021 join the team meeting and create 3 personas and their stories.
 
 9/24-26 join group meeting and design production view page.
+
+10/10 finish research and requirement
