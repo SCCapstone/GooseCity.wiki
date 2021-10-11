@@ -41,34 +41,30 @@ This Product View page will have:
 
 * User can checkout from Shopping Cart.
 
-## **The Check-out Page View**
+## **5. User can pay for checkout**
 ![Check-out](https://github.com/LittlePickle/cart/blob/main/Checkout.png)
-The BuffloBee Check-out page will contain the following feature:
-*On the top of the website, users can choose:
-	* Their card type or Payment Method.
-	* To use the method which already been saved to make the payment once the user has log-in with their account
-	* Enter the card information as a one-time purchase.
+* User can chosse their card type or Payment Method.
+* User can use the payment method and shipping information which already been saved to account.
+* User can enter the card and shipping information as a one-time purchase.
 
-* For the Shipping address, Those features will be included:
-	* User can type in their address for the single time purchase.
-	* User will be able to use their saved information once they had login.
+* User can view the order info will list up in the area. All the costs will be list detail in the section.
 
-* On the right of the webpage:
-	* The order info will list up in the area
-		* All the costs will be list detail in the section.
-		* The total amount will add up and show at end of the section
-	* The Buttom will lead the user to finish the payment info and process the final website.
-
-## **User Account**
+## **6. User can view and make changes to account**
 ![User Account](https://github.com/1146984342/ffff/blob/main/new.png)
+
+* User can view account information.
+* User can chouse to edit account information, view wishlist, view history and payment imformation from account home page.
+
 ![Address](https://github.com/1146984342/ffff/blob/main/add.png)
+
+* User can save shipping address information to account.
+
 ![wish list](https://github.com/Jiabei1208/stockperdiction/blob/master/3881632704302_.pic.jpg)
 
-This is a user information interface. It can display the user's personal information, shipping address and previous order records. At the same time, the bottom of the interface also displays the most worrying issues for consumers. If the customer has multiple addresses, they can be displayed one by one on individual users.
+* User can view wishlist.
 
-## **Order Histoy**
+## **7. User can view order histoy**
 ![Order Histoy](https://github.com/IvesZ/Design-/blob/main/6d5348d337711e13991e1041d0559a7.png)
-* Order histoy page
-  * User can view order histoy
-  * User can back to account by home button
-  * Ads and user can view linked products
+* User can view order histoy.
+* User can back to account by home button.
+* Ads and user can view linked products.
