@@ -1,21 +1,10 @@
-## **General Thoughts**
-
-* We went for a minimalist design for our web. Because over designed page will make customers difficult to find what they are looking for. We only want visuals and images for products so that we can keep things clean, clear, and concise. Customers can click on images to view products. With minimal color contrast and extensive use of black as the theme, users can clearly find the features they want.
-
-* Color Scheme 
-
-  Black (#000000), White (#FFFFFF), Blue  (#43c1f9)
-
-## **The Main View**
+## **1. User can view web app**
 ![Main View](https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)
-* This is the main view of the application. log in or sign in
-  * User can log in or sign in for account
-* Search products
-  * User can search products by name
-* Products display 
-  * Center holds a list of ADs and display in turns. 
-  * Display searched products 
-  * Under the ADs is a list of tops sells and  most recently viewed products.
+
+* User can search products by name.
+
+* User can view products on home page.
+
 
 ![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
 * The top bar changes after user log in
@@ -23,40 +12,38 @@
 ## **The Login Page**
 
 ![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)
+
+* User can login for an account.
+
 ![Sign up](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.46.18%20PM.png)
 
-These two pages are for login and sign up。
+* User can sgin uo for an account.
 
 ## **The Product View**
 ![Product View](https://github.com/mike3124/production1/blob/main/p2.png)
 This Product View page will have:
  
-*The pictures for products and different colors, sizes, and other information.
- 
-*Price, and discount.
+*User can check details for products include pictures, price, comments,discount, is in stock and detail information.
 
-*Customer can purchase directly or add to the shopping cart and pay it later, also can add promo code to see discount.
+*User can purchase directly or add to the shopping cart and pay it later, also can add promo code to see discount.
 
 *Show, it will support shipping and return.
 
-*Provide a comment area to customers for rate and write some comments for this production.
+*User can rate and write some comments for product.
 
-
-*Also, this will show this product is in stock right now. If not, customers can add this product to their wish list.
 
 ## **The Shopping Cart View**
 ![Shopping Cart](https://github.com/LittlePickle/cart/blob/main/Cart.png)
-The BuffloBee Shopping cart will contain the following feature:
 
-* The picture, name, and price of the Products that the user had add-in should list on the page clearly.
+* User can view products witch are in Shopping Cart .
 
-* User will be able to select/unselect things they want to purchase this time.
+* User can view basic imfomation of products shuch as picture, name, and price and subtotal.
 
-* User can choose to add or delete goods from the shopping cart directly.
+* User can select/unselect things they want to purchase.
 
-* All of the price info will list in the bottom right corner of the webpage. The subtotal will be list in detail.
+* User can add or delete goods from the shopping cart.
 
-* The "Proceed to Checkout" bottom will lead the user to the checkout page.
+* User can checkout from Shopping Cart.
 
 ## **The Check-out Page View**
 ![Check-out](https://github.com/LittlePickle/cart/blob/main/Checkout.png)
