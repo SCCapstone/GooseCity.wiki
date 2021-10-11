@@ -1,3 +1,8 @@
+## **October 10**
+
+Atteded grop meeting, finsihed Requirements Milestone and Research Milestone.
+Research Milestone Link: https://github.com/SCCapstone/research-milestone-IvesZ
+
 ## **October 3**
 
 Doing my research for eBay API
