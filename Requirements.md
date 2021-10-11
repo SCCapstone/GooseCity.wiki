@@ -9,7 +9,7 @@
 ![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
 * The top bar changes after user log in
 
-## **The Login Page**
+## **2. User can log in and sgin on**
 
 ![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)
 
@@ -17,9 +17,9 @@
 
 ![Sign up](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.46.18%20PM.png)
 
-* User can sgin uo for an account.
+* User can sgin on for an account.
 
-## **The Product View**
+## **3. User can view details for products**
 ![Product View](https://github.com/mike3124/production1/blob/main/p2.png)
 This Product View page will have:
  
@@ -32,10 +32,10 @@ This Product View page will have:
 *User can rate and write some comments for product.
 
 
-## **The Shopping Cart View**
+## **4. User can view Shopping Cart**
 ![Shopping Cart](https://github.com/LittlePickle/cart/blob/main/Cart.png)
 
-* User can view products witch are in Shopping Cart .
+* User can view products witch are in Shopping Cart.
 
 * User can view basic imfomation of products shuch as picture, name, and price and subtotal.
 
