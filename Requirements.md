@@ -5,10 +5,6 @@
 
 * User can view products on home page.
 
-
-![logned in Main View](https://github.com/IvesZ/Design-/blob/main/b78d30ad6c4c524df5695afbf54c7b3.png)
-* The top bar changes after user log in
-
 ## **2. User can log in and sgin on**
 
 ![Sign in](https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)
