@@ -5,3 +5,5 @@
 9/11/2021 Join the team meeting and created 3 persona and finish the 9 user stories
 
 9/26/2021 After a couple of group meetings, the prototype of BuffaloBee has been created. I was in charge of the Shopping Cart and The check-out.
+
+10/10/2021 Group meeting to decided use React to write front-end, finished Requirements Milestone remotely
