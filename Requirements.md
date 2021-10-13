@@ -81,6 +81,7 @@ This Product View page will have:
 * 9.3 The web will have a record of when did the goods have been added.
 
 ## **10. The administrator will be able to manage the user**
+![account change](https://github.com/Jiabei1208/stockperdiction/blob/master/6671634086946_.pic_hd.jpg)
 *10.1 The administrator will be able to add a new user as an administrator
 
 *10.2 The administrator will be able to see the user name of staff, and their email, first and last name.
