@@ -71,6 +71,7 @@ This Product View page will have:
 * 7.3 Ads and users can view linked products.
 
 ## **8. Stuff can log in as administrator**
+ ![admin](https://github.com/Jiabei1208/stockperdiction/blob/master/6681634088656_.pic_hd.jpg)
 * 8.1 Stuff will have an admin account once they have been hired.
 * 8.2 Administrator will be able to log in once they enter the right id and password.
 
