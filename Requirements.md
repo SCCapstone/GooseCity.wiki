@@ -76,6 +76,7 @@ This Product View page will have:
 * 8.2 Administrator will be able to log in once they enter the right id and password.
 
 ## **9. The administrator can manage the goods which sell on the online store**
+![manage goods](https://github.com/Jiabei1208/stockperdiction/blob/master/6691634090219_.pic_hd.jpg)
 * 9.1 The administrator will be able to add or delete the goods.
 * 9.2 The administrator will be able to a two-level category.
 * 9.3 The web will have a record of when did the goods have been added.
