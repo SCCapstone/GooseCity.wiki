@@ -64,8 +64,24 @@ This Product View page will have:
 
 * 6.4 User can view wishlist.
 
-## **7. User can view order histoy**
+## **7. Users can view order history**
 ![Order Histoy](https://github.com/IvesZ/Design-/blob/main/6d5348d337711e13991e1041d0559a7.png)
-* 7.1 User can view order histoy.
-* 7.2 User can back to account by home button.
-* 7.3 Ads and user can view linked products.
+* 7.1 User can view order history.
+* 7.2 User can back to account by the home button.
+* 7.3 Ads and users can view linked products.
+
+## **8. Stuff can log in as administrator**
+* 8.1 Stuff will have an admin account once they have been hired.
+* 8.2 Administrator will be able to log in once they enter the right id and password.
+
+## **9. The administrator can manage the goods which sell on the online store**
+* 9.1 The administrator will be able to add or delete the goods.
+* 9.2 The administrator will be able to a two-level category.
+* 9.3 The web will have a record of when did the goods have been added.
+
+## **10. The administrator will be able to manage the user**
+*10.1 The administrator will be able to add a new user as an administrator
+*10.2 The administrator will be able to see the user name of staff, and their email, first and last name.
+ 
+
+
