@@ -81,6 +81,7 @@ This Product View page will have:
 
 ## **10. The administrator will be able to manage the user**
 *10.1 The administrator will be able to add a new user as an administrator
+
 *10.2 The administrator will be able to see the user name of staff, and their email, first and last name.
  
 
