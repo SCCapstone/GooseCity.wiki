@@ -1,5 +1,5 @@
 # System Architecture
-1. 
+1. We use Herokuapp to deploy our webapp.
 
 2. 
 
