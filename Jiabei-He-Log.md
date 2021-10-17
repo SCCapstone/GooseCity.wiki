@@ -1,3 +1,6 @@
+#OCT9-OCT17
+Thrid meeting, discuss how to write the architecture milestone.
+
 # OCT3-OCT9
 Doing milestone research. upload the project 
 https://github.com/SCCapstone/research-milestone-Jiabei1208
