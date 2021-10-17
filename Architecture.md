@@ -1,4 +1,11 @@
-# System Architecture
+# Architecture
+1. There will be a traditional shopping cart website Written in Python, using the Mongo Database and React-Boostrap library and the service is Herokuapp.Countdown API is our API that plan to use.
+
+2. Pipenv for Django and npm for React is our package/build manager.
+
+3. 
+
+# Webapp System Architecture
 1. We use Herokuapp to deploy our webapp.
 
 2. We don't use virtual machines to develop website.
