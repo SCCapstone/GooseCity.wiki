@@ -17,37 +17,52 @@ A) Login Page:
 > * Footer
 
 B) Main Page:
-> * **Customer Table**
-> * **Analytical View**
-> * Detailed View
-> * Edit View
-> * Delete Window
+> * **header**
+> * Tool bar
+> * Products View
+> * Footer
+
+C) Product Page:
+> * **header**
+> * Tool bar
+> * Product View
+> * Add Shopping Cart
+> * Buy
+> * Footer
+
+D) Shopping Cart View:
+> * **header**
+> * Tool bar
+> * Shopping Cart Products View
+> * Buy
+> * Footer
+
+E) Check-out Page View:
+> * **header**
+> * Check-out View
+> * Pay
+> * Footer
+
+E) User Account View:
+> * **header**
+> * Tool bar
+> * Accounts View
+> * Footer
+
+E) Histoy View:
+> * **header**
+> * Tool bar
+> * Histoy' Products View
 > * Footer
 
 5. **Database Schemas**: Subject to change based on sponsor request.<br><br>
-`Customer = { `<br>
- `CompanyName: String,`<br>
- `ContactName: String,`<br>
- `Email: String,`<br>
- `LastPurchase: Date,`<br>
- `Purchases: [{`<br>
-    `type: mongoose.Schema.ObjectId,`<br>
-    `ref: 'purchase',`<br>
-    `required: false,`<br>
-  `}]`<br>
-`}`<br>
-
-
-`Purchase = {` <br>
-`Amount: Number,`<br>
-`Items: [String],`<br>
-`Date: Date,`<br>
-`Customer: {`<br>
-    `type: mongoose.Schema.ObjectId,`<br>
-    `ref: 'customer',`<br>
-    `required: true,`<br>
-`}`<br>
-`Status: String, //Ordered, Processing, Delivered, etc... `<br>
+`product = { `<br>
+ `ProductName: String,`<br>
+ `link: String,`<br>
+ `image: String,`<br>
+ `condition: String,`<br>
+ `free_returns: boolean,`<br>
+ `prices: double<br>
 `}`<br>
 
 
@@ -55,9 +70,12 @@ B) Main Page:
 `FirstName: String, `<br>
 `LastName: String, `<br>
 `Email: String, `<br>
+`ShippingAddress: String, `<br>
+`PaymentAddress: String, `<br>
 `EmployeeID: Number, `<br>
 `dateCreated: Date, `<br>
-`role: String, //Admin (Full functionality), IT(User management), standard user(Database r/w/d functionality but no user creation)? `<br>
+`ShoppingCart: String[], `<br>
+`role: String, //Admin (Full functionality), standard user(Database r/w/d functionality but no user creation)? `<br>
 `verificationToken: String, //Used for authentication of user`<br>
 `passwordHash: String //Hashed password to be used for logins.`<br>
 `}`<br>
