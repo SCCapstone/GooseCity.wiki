@@ -1,4 +1,4 @@
-#OCT9-OCT17
+# #OCT9-OCT17
 Thrid meeting, discuss how to write the architecture milestone.
 
 # OCT3-OCT9
