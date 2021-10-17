@@ -1,7 +1,7 @@
 # System Architecture
 1. We use Herokuapp to deploy our webapp.
 
-2. 
+2. We don't use virtual machines to develop website.
 
 3. Functions, Methods, REST API hooks: <br>
 <br>
