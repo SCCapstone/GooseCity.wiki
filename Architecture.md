@@ -138,6 +138,7 @@ B) Main Page:
 
 (https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)<br>
 Main page view
+
 C) Product Page:
 > * **header**
 > * Tool bar
