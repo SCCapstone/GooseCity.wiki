@@ -21,11 +21,13 @@
 
 3. This web will be a traditional web app, not SPA, Because:
 
-a)Using SPA will waste a lot of time and effort to “reinvent the wheel”, and will raise the time consuming and relative unnecessarily.
+     a)Using SPA will waste a lot of time and effort to “reinvent the wheel”, and will raise the time consuming and 
+     relative unnecessarily.
 
 
-b)This web app will face all the users which will include those users who just know mouse-clicking, so we are not ready to make the user preferences as part of the workflow.
-Functions, Methods, REST API hooks: <br>
+     b)This web app will face all the users which will include those users who just know mouse-clicking, so we are 
+     not ready to make the user preferences as part of the workflow.
+     Functions, Methods, REST API hooks: <br>
 <br>
 
 
