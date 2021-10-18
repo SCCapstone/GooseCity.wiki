@@ -5,3 +5,5 @@
 9/24-26 join group meeting and design production view page.
 
 10/10 finish research and requirement https://github.com/SCCapstone/research-milestone-mike3124 and this is my research
+
+10/17 take a meeting and talk about architecture.
