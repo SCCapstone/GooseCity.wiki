@@ -9,3 +9,5 @@
 10/10/2021 Group meeting to decided use React to write front-end, finished Requirements Milestone remotely 
 research milestone link:
 https://github.com/LittlePickle/research-milestone-ChenhaoCui
+
+10/07/2021 Group meeting, set up the Architecture 
