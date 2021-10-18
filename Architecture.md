@@ -20,7 +20,9 @@
 2. We don't use virtual machines to develop web apps. We use multiple URLs to save our web page on the server, when the user needs to go to another page just click that URLS and have data transfer from the server.
 
 3. This web will be a traditional web app, not SPA, Because:
+
 a)Using SPA will waste a lot of time and effort to “reinvent the wheel”, and will raise the time consuming and relative unnecessarily.
+
 
 b)This web app will face all the users which will include those users who just know mouse-clicking, so we are not ready to make the user preferences as part of the workflow.
 Functions, Methods, REST API hooks: <br>
