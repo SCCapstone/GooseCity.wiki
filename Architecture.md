@@ -123,6 +123,7 @@ A) Login Page:
 > * Create account
 > * Forgot username/password
 > * Footer
+
 (https://github.com/Jiabei1208/stockperdiction/blob/master/Screen%20Shot%202021-09-26%20at%208.48.29%20PM.png)<br>
 Login page for Sign in preview
 
@@ -134,6 +135,7 @@ B) Main Page:
 > * Tool bar
 > * Products View
 > * Footer
+
 (https://github.com/IvesZ/Design-/blob/main/78fca6cdb98714fb4938b6061495322.png)<br>
 Main page view
 C) Product Page:
@@ -143,6 +145,7 @@ C) Product Page:
 > * Add Shopping Cart
 > * Buy
 > * Footer
+
 (https://github.com/mike3124/production1/blob/main/p2.png)<br>
 Product page
 
@@ -152,6 +155,7 @@ D) Shopping Cart View:
 > * Shopping Cart Products View
 > * Buy
 > * Footer
+
 (https://github.com/LittlePickle/cart/blob/main/Cart.png)<br>
 Shopping cart preview
 
@@ -160,6 +164,7 @@ E) Check-out Page View:
 > * Check-out View
 > * Pay
 > * Footer
+
 (https://github.com/LittlePickle/cart/blob/main/Checkout.png)<br>
 check-out page
 
@@ -168,6 +173,7 @@ E) User Account View:
 > * Tool bar
 > * Accounts View
 > * Footer
+
 (https://github.com/1146984342/ffff/blob/main/new.png)<br>
 User’s account main page <br>
 (https://github.com/1146984342/ffff/blob/main/add.png)<br>
@@ -180,6 +186,7 @@ E) Histoy View:
 > * Tool bar
 > * Histoy' Products View
 > * Footer
+
 (https://github.com/IvesZ/Design-/blob/main/6d5348d337711e13991e1041d0559a7.png)<br>
 Order History
 
