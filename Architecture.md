@@ -3,7 +3,7 @@
 
 2. Pipenv for Django and npm for React is our package/build manager.
 
-3. Jiabei he - delopy webpages and Back-end developer.
+Jiabei he - delopy webpages and Back-end developer.
  
 Weihang - back-end developer and database link.   
 
