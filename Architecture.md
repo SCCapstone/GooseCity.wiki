@@ -12,7 +12,8 @@
 
 * Zeliang: Back-end developer. Build back-end APIs and MongoDB.
 
-Xingcheng ren: Front-end developer and database link, Testing the group code.
+* Xingcheng ren: Front-end developer and database link, Testing the group code.
+
 # System Architecture
 1. We use Herokuapp to deploy our web app.
 
