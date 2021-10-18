@@ -1,3 +1,7 @@
+## **October 17**
+
+Atteded grop meeting, finsihed Architecture and re-build project.
+
 ## **October 10**
 
 Atteded grop meeting, finsihed Requirements Milestone and Research Milestone.
