@@ -176,7 +176,7 @@ E) Check-out Page View:
 (https://github.com/LittlePickle/cart/blob/main/Checkout.png)<br>
 check-out page
 
-E) User Account View:
+F) User Account View:
 > * **header**
 > * Tool bar
 > * Accounts View
@@ -189,7 +189,7 @@ User’s address page<br>
 (https://github.com/Jiabei1208/stockperdiction/blob/master/3881632704302_.pic.jpg)<br>
 Wish List page
 
-E) Histoy View:
+G) Histoy View:
 > * **header**
 > * Tool bar
 > * Histoy' Products View
