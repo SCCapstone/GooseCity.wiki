@@ -44,6 +44,7 @@
 
 5. Functions, Methods, REST API hooks: <br>
 <br>
+
 * addProduct(ProductName, Link, Image, Condition, Free_returns, Prices);<br>
 
 > ProductName: String, Name of products<br>
