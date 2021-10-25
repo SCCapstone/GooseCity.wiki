@@ -1,5 +1,5 @@
 ## **October 24 2021**
-Join the group meeting. added readme and watch the lecture vedio to learn how to use branch and merge. trying to reslove the merge confilct and test the project codebase. The IDE that i used is Pycharm. 
+Join the group meeting. added readme and watch the lecture video to learn how to use branch and merge. trying to resolve the merge conflict and test the project codebase. The IDE that I used is Pycharm. 
 
 ## **October 17 2021**
 Join the group meeting to finish the Architecture Milestone. helping the group to test the code of function of USERs,addproducts, and Account. 
