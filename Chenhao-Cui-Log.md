@@ -11,3 +11,5 @@ research milestone link:
 https://github.com/LittlePickle/research-milestone-ChenhaoCui
 
 10/07/2021 Group meeting, set up the Architecture 
+
+10/24/2021 Group meeting, readme edited, make sure source control all set
