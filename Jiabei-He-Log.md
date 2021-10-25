@@ -1,3 +1,6 @@
+#OCT17-24
+attended meeting. created branch, added new things to readme.
+
 # OCT9-OCT17
 Thrid meeting, discuss how to write the architecture milestone.
 
