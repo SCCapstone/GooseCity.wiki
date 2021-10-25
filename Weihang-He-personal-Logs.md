@@ -7,3 +7,4 @@
 10/10 finish research and requirement https://github.com/SCCapstone/research-milestone-mike3124 and this is my research
 
 10/17 take a meeting and talk about architecture.
+10/24 take a meeting and talk about how to use git
