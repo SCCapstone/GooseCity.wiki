@@ -1,3 +1,7 @@
+## **October 24**
+
+Atteded grop meeting. Added readme, merged a branch and helped team.
+
 ## **October 17**
 
 Atteded grop meeting, finsihed Architecture and re-build project.
