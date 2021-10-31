@@ -1,1 +1,9 @@
- 2
+Our software is not violating any licensing agreements as we are only using open-source software<br>
+We plan to use Mongo DB<br>
+Mongo DB community license is open source <br>
+https://www.mongodb.com/compass-community-license-agreement <br>
+
+We also plan on developing with node.js and Django, which are an open-source along with all the packages it contains <br>
+
+There are no intellectual property constraints set by our client at this point<br>
+Users should not be able to break the law or post any copyrighted works onto the webapp<br>
