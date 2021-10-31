@@ -1,4 +1,4 @@
-Our software is not violating any licensing agreements as we are only using open-source software<br>
+Our website is not violating any licensing agreements as we are only using open-source software<br>
 We plan to use Mongo DB and Countdown API<br>
 Mongo DB community license is open source <br>
 https://www.mongodb.com/compass-community-license-agreement <br>
