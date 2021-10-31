@@ -9,3 +9,5 @@
 10/17 take a meeting and talk about architecture.
 
 10/24 take a meeting and talk about how to use git.
+
+10/31 we take a meeting and discuss the legal issue and other problems we may meet.
