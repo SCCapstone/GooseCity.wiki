@@ -1,3 +1,7 @@
+## **October 31**
+
+Atteded grop meeting. Finsihed Ethical, Legal, Security Milestone.
+
 ## **October 24**
 
 Atteded grop meeting. Added readme, merged a branch and helped team.
