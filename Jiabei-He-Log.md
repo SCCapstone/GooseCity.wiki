@@ -1,4 +1,7 @@
-#OCT17-24
+# OCT17-31
+attend meeting. Finish Ethical, Legal, and Security Considerations Milestone
+
+# OCT17-24
 attended meeting. created branch, added new things to readme.
 
 # OCT9-OCT17
