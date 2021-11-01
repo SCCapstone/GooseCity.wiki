@@ -1,3 +1,5 @@
+## **October 31 2021
+Join the group meeting. finished the text of security issues and accept the coding work from the team. 
 ## **October 24 2021**
 Join the group meeting. added readme and watch the lecture video to learn how to use branch and merge. trying to resolve the merge conflict and test the project codebase. The IDE that I used is Pycharm. Keep practicing using GitHub in Pycharm, how to fit together well
 ## **October 17 2021**
