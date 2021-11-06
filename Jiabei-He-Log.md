@@ -1,3 +1,6 @@
+# NOC1-7
+learned firebase.
+
 # OCT17-31
 attend meeting. Finish Ethical, Legal, and Security Considerations Milestone
 
