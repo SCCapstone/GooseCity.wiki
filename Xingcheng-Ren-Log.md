@@ -1,3 +1,6 @@
+## **November 1-7 2021
+learn the basic knowledge of firehouse and framework. watch the Python video that teaches you how to find a pass and modify the variable in the function. 
+
 ## **October 31 2021
 Join the group meeting. finished the text of security issues and accept the coding work from the team. 
 ## **October 24 2021**
