@@ -1,3 +1,7 @@
+## **November 14**
+
+merged the main view and closed the issue. And, working on the database.
+
 ## **November 8**
 
 Working on the Main view and backend APIs.
