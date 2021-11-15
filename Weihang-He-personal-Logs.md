@@ -11,3 +11,7 @@
 10/24 take a meeting and talk about how to use git.
 
 10/31 we take a meeting and discuss the legal issue and other problems we may meet.
+
+11/7 we take group meeting and talk about project.
+
+11/14 working on project.
