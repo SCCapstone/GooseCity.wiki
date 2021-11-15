@@ -15,3 +15,7 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 10/24/2021 Group meeting, readme edited, make sure source control all set
 
 10/31/2021 Group meeting, Ethical, Legal, and Security wiki has been added
+
+11/7/2021 Group meeting, Take the shopping cart job
+
+11/7/2021 Working on the project.
