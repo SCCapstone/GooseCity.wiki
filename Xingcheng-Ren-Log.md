@@ -1,3 +1,5 @@
+## **November 8-14 2021
+Join the small group meeting with Weihang, learning how to use Springframe work and the usage of. Accept the page view teamwork from the Github issue.
 ## **November 1-7 2021
 learn the basic knowledge of firehouse and framework. watch the Python video that teaches you how to find a pass and modify the variable in the function. 
 
