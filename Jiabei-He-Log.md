@@ -1,3 +1,6 @@
+# NOC7-14
+working on login, register pages.
+
 # NOC1-7
 learned firebase.
 
