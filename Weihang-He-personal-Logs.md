@@ -15,3 +15,5 @@
 11/7 we take group meeting and talk about project.
 
 11/14 working on project.
+
+11/19 working on product view page 
