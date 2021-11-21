@@ -1,7 +1,10 @@
-# NOC7-14
+# NOV14-21
+finish login and register function, working on deployment. 
+
+# NOV7-14
 working on login, register pages.
 
-# NOC1-7
+# NOV1-7
 learned firebase.
 
 # OCT17-31
