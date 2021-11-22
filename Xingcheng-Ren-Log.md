@@ -1,3 +1,5 @@
+## **November 22 2021
+working on product view pages. 
 ## **November 8-14 2021
 Join the small group meeting with Weihang, learning how to use Springframe work and the usage of. Accept the page view teamwork from the Github issue.
 ## **November 1-7 2021
