@@ -1,3 +1,7 @@
+## **November 21**
+
+merged a branch, fixed header and fooder contents added token and make the login and register button disable when user login, added shopping cart APIs and fixed a branch issues.
+
 ## **November 14**
 
 merged the main view and closed the issue. And, working on the database.
