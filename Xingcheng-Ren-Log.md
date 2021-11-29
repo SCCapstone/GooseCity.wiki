@@ -1,7 +1,9 @@
+## **November 28 2021
+working on product view pages. learning how to use react in the view page and Learned the grammar application of react and the usage of braces and the data transfer of react -pops.
 ## **November 22 2021
 working on product view pages. 
 ## **November 8-14 2021
-Join the small group meeting with Weihang, learning how to use Springframe work and the usage of. Accept the page view teamwork from the Github issue.
+Join the small group meeting with Weihang. Accept the page view teamwork from the Github issue.
 ## **November 1-7 2021
 learn the basic knowledge of firehouse and framework. watch the Python video that teaches you how to find a pass and modify the variable in the function. 
 
