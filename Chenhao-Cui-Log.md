@@ -21,3 +21,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 11/7/2021 Working on the project.
 
 11/22/2021 Finished the frontend and back end of the shoping cart, debuging
+
+11/29/2021 Bug fixing
