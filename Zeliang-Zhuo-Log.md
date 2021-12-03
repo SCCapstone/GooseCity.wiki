@@ -1,3 +1,11 @@
+## **December 3**
+
+Fixing bugs, testing the project, helping team members. PoC Demo and made release V0.1.
+
+## **November 28**
+
+Happy Thanksgiving!!!!
+
 ## **November 21**
 
 merged a branch, fixed header and fooder contents added token and make the login and register button disable when user login, added shopping cart APIs and fixed a branch issues.
