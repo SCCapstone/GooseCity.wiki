@@ -1,8 +1,8 @@
-#NOC28-DEC3
+# NOC28-DEC3
 finish the deployment and prepare for POC demo.
 
-#NOC21-28
-nothing, hoilday.
+# NOC21-28
+nothing, holiday.
 
 # NOV14-21
 finish login and register function, working on deployment. 
