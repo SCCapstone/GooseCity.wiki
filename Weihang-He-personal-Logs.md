@@ -17,3 +17,8 @@
 11/14 working on project.
 
 11/19 working on product view page 
+
+11/30 finished product view page 
+
+12/2 Complete deployment
+12/3 finished Poc demo video
