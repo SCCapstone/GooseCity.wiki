@@ -27,3 +27,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 11/30/2021 Creat another Shopping cart and backend as backup plan
 
 12/1/2021 Shopping cart ready to deployed
+
+1/15/2022 Introduce the code the new team member Logan
