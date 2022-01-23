@@ -25,3 +25,7 @@
 12/2 Complete deployment
 
 12/3 finished Poc demo video
+
+1/15 welcome new members
+
+1/22share idea about what should add to project
