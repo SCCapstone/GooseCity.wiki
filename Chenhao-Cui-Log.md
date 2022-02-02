@@ -29,3 +29,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 12/1/2021 Shopping cart ready to deployed
 
 1/15/2022 Introduce the code the new team member Logan
+
+2/1/2022 Coding for change the Database from MogoDB to mySQL To make the code more easy to understand
