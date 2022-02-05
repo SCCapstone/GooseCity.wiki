@@ -29,3 +29,5 @@
 1/15 welcome new members
 
 1/22share idea about what should add to project
+
+2/3 talk about database and decide change to Mysql
