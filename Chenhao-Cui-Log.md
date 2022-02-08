@@ -16,6 +16,7 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 
 10/31/2021 Group meeting, Ethical, Legal, and Security wiki has been added
 
+
 11/7/2021 Group meeting, Take the shopping cart job
 
 11/7/2021 Working on the project.
@@ -31,3 +32,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 1/15/2022 Introduce the code the new team member Logan
 
 2/1/2022 Coding for change the Database from MogoDB to mySQL To make the code more easy to understand
+
+2/7/2022 Still doing the coding at the backend
