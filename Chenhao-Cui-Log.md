@@ -34,3 +34,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 2/1/2022 Coding for change the Database from MogoDB to mySQL To make the code more easy to understand
 
 2/7/2022 Still doing the coding at the backend
+
+2/13/2022 Since the code from last semester was excessively long and not easily modified modularly, making it difficult for new members to learn, we decided to completely refactor the code after a group discussion. The new code will be released by 2/15/2022 and will include all the features that the old code had and the beta version is largely complete
