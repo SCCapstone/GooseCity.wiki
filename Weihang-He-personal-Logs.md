@@ -31,3 +31,5 @@
 1/22share idea about what should add to project
 
 2/3 talk about database and decide change to Mysql
+
+2/14 papering for new code.
