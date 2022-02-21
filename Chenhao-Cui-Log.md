@@ -17,6 +17,7 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 10/31/2021 Group meeting, Ethical, Legal, and Security wiki has been added
 
 
+
 11/7/2021 Group meeting, Take the shopping cart job
 
 11/7/2021 Working on the project.
@@ -36,3 +37,5 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 2/7/2022 Still doing the coding at the backend
 
 2/13/2022 Since the code from last semester was excessively long and not easily modified modularly, making it difficult for new members to learn, we decided to completely refactor the code after a group discussion. The new code will be released by 2/15/2022 and will include all the features that the old code had and the beta version is largely complete
+
+2/20/2022 Push the beta code to the main branch, wait for the other group member push the rest of the code
