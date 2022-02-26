@@ -33,3 +33,5 @@
 2/3 talk about database and decide change to Mysql
 
 2/14 papering for new code.
+
+2/25 collect all works and prepare for deploy
