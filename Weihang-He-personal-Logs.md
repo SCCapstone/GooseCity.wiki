@@ -39,3 +39,6 @@
 3/23 fixing bug
 
 3/30 checking and prepare for deploy
+
+4/2 deploy finished and testing.
+4/3 all function works.
