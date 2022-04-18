@@ -49,3 +49,4 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 3/28/2022 Partial beautification of the front end
 
 4/3/2022 All of the code has been deployed, add a new readme.
+4/10/2022 - 4/17/2022 Fix all the bug from RC1
