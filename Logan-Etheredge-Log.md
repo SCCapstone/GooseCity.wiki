@@ -1,3 +1,7 @@
+# April 24, 2022
+
+Added LinkedIn profile to website, recorded part of final demo video, prepared website for 1.0 release
+
 # April 17, 2022
 
 Tested hackstreetboys' project, created issues
