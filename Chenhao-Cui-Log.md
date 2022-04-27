@@ -52,4 +52,4 @@ https://github.com/LittlePickle/research-milestone-ChenhaoCui
 
 4/10/2022 - 4/17/2022 Fix all the bug from RC1
 
-4/25/2022 Everything finshed!
+4/25/2022 v 1.0 ready!
